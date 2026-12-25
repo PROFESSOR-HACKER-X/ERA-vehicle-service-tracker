@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vehicle Service Tracker — ERA | CODE X</title><link rel="stylesheet" href="style.css"></head><body><main class="wrap">
+<header class="hero"><div class="eyebrow">ERA | CODE X ★ Everyday Tool</div><h1>Vehicle Service Tracker</h1><p class="lead">Keep every oil change, tyre swap and service record in one place — with due-date warnings before anything is overdue.</p></header>
+<section class="card"><h2>Add a service record</h2><div class="grid g3">
+ <div><label for="vehicle">Vehicle</label><input id="vehicle" placeholder="e.g. Corolla / CD 70"></div>
+ <div><label for="service">Service</label><select id="service">
+ <option>Oil Change</option><option>Tyre Change</option><option>Brake Service</option>
+ <option>Battery</option><option>Full Service</option><option>Air Filter</option>
+ <option>Coolant</option><option>Other</option></select></div>
+ <div><label for="date">Service date</label><input id="date" type="date"></div>
+ <div><label for="odo">Odometer (km)</label><input id="odo" type="number" min="0" placeholder="45000"></div>
+ <div><label for="nextDate">Next due date</label><input id="nextDate" type="date"></div>
+ <div><label for="cost">Cost (Rs)</label><input id="cost" type="number" min="0" placeholder="3500"></div></div>
+ <div class="row" style="margin-top:14px"><button class="btn" id="addBtn">+ Save Record</button>
+ <div class="grow"><input id="search" placeholder="Search vehicle or service…"></div></div>
+ <div class="status" id="status">Records save on this device only.</div></section>
+ <section class="card"><div class="grid g3">
+ <div class="stat"><b id="statCount">0</b><span>Records</span></div>
+ <div class="stat"><b id="statCost">Rs 0</b><span>Total spent</span></div>
+ <div class="stat"><b id="statDue">0</b><span>Due / overdue</span></div></div>
+ <div id="list" style="margin-top:16px"></div>
+ <div class="row" style="margin-top:14px"><button class="btn ghost" id="clearBtn">Clear All Records</button></div></section>
+<footer class="brand"><div><strong>DEVELOPER : PROFESSOR | PARI</strong></div><div>TEAM : ERA | FAMILY</div>
+<a class="join" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">★ Join WhatsApp Channel</a></footer>
+</main><script src="script.js"></script></body></html>
